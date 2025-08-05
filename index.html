@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Brain Tumor Detector</title>
+</head>
+<body>
+    <h1>Brain Tumor Classification</h1>
+    <form method="POST" enctype="multipart/form-data">
+        <input type="file" name="image" required><br><br>
+        <button type="submit">Predict</button>
+    </form>
+
+    {% if prediction %}
+        <h2>Result: {{ prediction }}</h2>
+        <img src="{{ image_path }}" alt="Uploaded Image" width="200px">
+    {% endif %}
+</body>
+</html>
